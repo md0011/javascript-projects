@@ -1,6 +1,6 @@
 # JavaScript Projects Collection 🚀
 
-A collection of JavaScript projects built from scratch using HTML, CSS, and JavaScript.
+This repository is a collection of JavaScript projects for developers of all levels. Whether you're a beginner looking to practice your fundamentals or a seasoned developer exploring new techniques, you'll find something here to challenge and inspire you.
 
 Each project includes:
 * Live Demo 🌐
